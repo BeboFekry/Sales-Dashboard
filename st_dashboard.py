@@ -9,7 +9,7 @@ st.set_page_config(layout='wide')
 #     st.session_state.df.drop_duplicates(inplace=True)
 #     st.session_state.df['total_price'] = st.session_state.df['Quantity'] * st.session_state.df['UnitPrice']
 
-df = pd.read_excel("datasets\E-commerce dataset\E-commerce dataset.xlsx")
+df = pd.read_excel("E-commerce dataset.xlsx")
 df.drop('Row', axis=1, inplace=True)
 df.drop('coloumn', axis=1, inplace=True)
 
