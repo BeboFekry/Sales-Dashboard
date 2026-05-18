@@ -4,7 +4,7 @@ import pandas as pd
 
 st.set_page_config(layout='wide')
 
-df = pd.read_excel("datasets\E-commerce dataset\E-commerce dataset.xlsx")
+df = pd.read_excel("E-commerce dataset.xlsx")
 df.drop('Row', axis=1, inplace=True)
 df.drop('coloumn', axis=1, inplace=True)
 
